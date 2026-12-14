@@ -618,6 +618,109 @@ body {
   margin-top: 1rem;
 }
 
+/* Modal de contacto */
+.contact-modal-content {
+  max-width: 560px;
+  padding: 2.75rem;
+}
+
+.project-modal-content { max-width: 1040px; }
+
+.contact-modal-content h2 { margin-bottom: 1.5rem; }
+.contact-options { display: grid; gap: 0.75rem; }
+.contact-option {
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--color-secondary);
+  border-radius: 8px;
+  background: var(--color-bg);
+  text-decoration: none;
+}
+.contact-option a { text-decoration: none; }
+.contact-label { color: var(--color-text-muted); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em; }
+.contact-value { color: var(--color-text-main); font-size: 0.95rem; font-weight: 600; overflow-wrap: anywhere; }
+a.contact-option:hover, .email-link:hover { border-color: var(--color-accent); color: var(--color-accent); }
+.email-option { align-items: flex-start; }
+.copy-email { border: 0; background: none; padding: 0; color: var(--color-accent); font: inherit; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+.copy-confirmation { min-height: 1em; color: var(--color-text-muted); font-size: 0.8rem; }
+.close-modal { border: 0; background: transparent; }
+
+@media (max-width: 600px) {
+  .contact-modal-content { padding: 2.25rem 1.25rem 1.5rem; }
+}
+
+/* ==========================================
+   7. COMPONENTES KPI Y GRÁFICAS PARA MODALES
+   ========================================== */
+.kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.kpi-card {
+  background-color: #f7fafc;
+  border: 1px solid var(--color-secondary);
+  border-radius: 8px;
+  padding: 1.2rem 1rem;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+}
+
+.kpi-value {
+  display: block;
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+}
+
+.kpi-label {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+  margin-top: 0.3rem;
+  font-weight: 500;
+}
+
+.chart-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f8fafc;
+  border: 1px dashed var(--color-secondary);
+  border-radius: 8px;
+  padding: 1.5rem 1rem;
+  margin: 1.5rem 0;
+}
+
+.responsive-chart {
+  max-width: 100%;
+  height: auto;
+  max-height: 420px;
+  border-radius: 6px;
+  display: block;
+}
+
+.project-detail-section { margin-top: 1.75rem; }
+.project-detail-section h3 { margin-bottom: 0.75rem; color: var(--color-text-main); font-size: 1.15rem; }
+.project-detail-section .modal-description { margin-bottom: 0; }
+.project-kpis { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.project-kpis .kpi-value { color: var(--color-accent); }
+.project-chart { margin-top: 1rem; padding: 1.5rem; }
+.project-chart .responsive-chart { width: 100%; max-height: none; }
+.chart-caption { margin-top: 0.75rem; color: var(--color-text-muted); font-size: 0.85rem; line-height: 1.5; }
+.project-conclusions { padding-left: 1.25rem; color: var(--color-text-muted); line-height: 1.65; }
+.project-conclusions li + li { margin-top: 0.55rem; }
+
+@media (max-width: 600px) {
+  .project-kpis { grid-template-columns: 1fr; }
+}
+
 /* ==========================================
    6. ADAPTACIÓN RESPONSIVA (TABLET / MÓVIL)
    ========================================== */
