@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Roberto De Paz | Portafolio</title>
+  <meta name="description" content="Portafolio de Roberto De Paz, analista de datos e ingeniero geofísico: proyectos con Python, SQL y análisis geoespacial.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -19,6 +20,7 @@
     </a>
     <nav class="nav-links">
       <a href="#sobre-mi">Sobre mí</a>
+      <a href="#habilidades">Habilidades</a>
       <a href="#proyectos">Proyectos</a>
       <a href="#contacto" class="btn-contact" onclick="event.preventDefault(); openModal('modal-contacto')">Contacto</a>
     </nav>
@@ -32,7 +34,10 @@
     <p class="hero-subtitle">
       Transformo datos complejos en soluciones estratégicas para el sector energético y de recursos naturales.
     </p>
-    <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+    <div class="hero-actions">
+      <a href="#proyectos" class="btn-primary">Ver proyectos</a>
+      <a href="extra/ROBERTO_DE_PAZ_CV.pdf" class="btn-secondary" target="_blank" rel="noopener noreferrer">Ver CV</a>
+    </div>
   </div>
 </section>
 
@@ -67,20 +72,11 @@
     <!-- BLOQUE 1: EXPERIENCIA PROFESIONAL -->
     <div class="timeline-block">
       <h2 class="section-title">Experiencia Profesional <span class="dot">•</span></h2>
-      <p class="section-subtitle">Trayectoria técnica en geociencias, análisis de datos y consultoría de proyectos.</p>
+      <p class="section-subtitle">Trayectoria técnica en geociencias y análisis de datos.</p>
 
       <div class="timeline">
         
         <div class="timeline-item left">
-          <div class="timeline-content">
-            <span class="timeline-date">2025 - Presente</span>
-            <h3>Consultor Independiente</h3>
-            <p class="company">Proyectos de Geociencias y Construcción</p>
-            <p>Prestación de servicios especializados de asesoría técnica y financiera para proyectos de infraestructura, combinando el análisis de datos con la ejecución en campo.</p>
-          </div>
-        </div>
-
-        <div class="timeline-item right">
           <div class="timeline-content">
             <span class="timeline-date">2023 - 2025</span>
             <h3>Ingeniero Analista de Campo</h3>
@@ -89,7 +85,7 @@
           </div>
         </div>
 
-        <div class="timeline-item left">
+        <div class="timeline-item right">
           <div class="timeline-content">
             <span class="timeline-date">2022 - 2023</span>
             <h3>Intern de Ingeniería</h3>
@@ -119,7 +115,7 @@
 
         <div class="timeline-item right">
           <div class="timeline-content">
-            <span class="timeline-date">2018 - 2023</span>
+            <span class="timeline-date">2018 - 2026</span>
             <h3>Ingeniería Geofísica</h3>
             <p class="company">Instituto Politécnico Nacional (IPN)</p>
             <p>Especialización en modelado físico-matemático, procesamiento de señales y métodos cuantitativos aplicados a la resolución de problemas complejos.</p>
@@ -129,6 +125,33 @@
       </div>
     </div>
 
+  </div>
+</section>
+
+<!-- SECCIÓN HABILIDADES -->
+<section id="habilidades" class="skills-section">
+  <div class="projects-container">
+    <h2 class="section-title">Habilidades <span class="dot">•</span></h2>
+    <p class="section-subtitle">Herramientas y métodos que uso para analizar datos y comunicar resultados.</p>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <h3>Análisis de datos</h3>
+        <p>Python (Pandas, NumPy, scikit-learn, SciPy), SQL, limpieza de datos, análisis exploratorio y estadística.</p>
+      </div>
+      <div class="skill-card">
+        <h3>SIG y geociencias</h3>
+        <p>ArcGIS, QGIS, Google Earth Pro, análisis espacial y procesamiento de datos geofísicos.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Análisis de negocio</h3>
+        <p>KPI, análisis de cohortes, tasas de conversión y análisis de tendencias.</p>
+      </div>
+      <div class="skill-card">
+        <h3>Visualización y reportes</h3>
+        <p>Tableau, Matplotlib, Seaborn, Excel, PowerPoint e informes técnicos.</p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -152,14 +175,6 @@
         <span class="project-tag">Python • Pandas • Matplotlib • Seaborn</span>
         <h3>Rentabilidad y Optimización de Marketing • Showz</h3>
         <p>Análisis de adquisición, conversión, cohortes y retorno para orientar la inversión en marketing.</p>
-        <span class="btn-more">Ver detalle +</span>
-      </div>
-
-      <!-- Tarjeta 3 -->
-      <div class="project-card" onclick="openModal('modal-demo-3')">
-        <span class="project-tag">Categoría • Tecnología</span>
-        <h3>Nombre del Proyecto 3</h3>
-        <p>Descripción breve del proyecto para mostrar el formato de la tarjeta principal.</p>
         <span class="btn-more">Ver detalle +</span>
       </div>
     </div>
@@ -226,7 +241,7 @@
       <div class="kpi-grid project-kpis">
         <div class="kpi-card"><span class="kpi-value">30.6%</span><span class="kpi-label">Conversión de la Fuente 1</span></div>
         <div class="kpi-card"><span class="kpi-value">14.2%</span><span class="kpi-label">Conversión de la Fuente 4, de mayor tráfico</span></div>
-        <div class="kpi-card"><span class="kpi-value">30×+</span><span class="kpi-label">ROMI inicial observado en Fuentes 9 y 10</span></div>
+        <div class="kpi-card"><span class="kpi-value">1.49</span><span class="kpi-label">ROMI de la Fuente 1, el más alto</span></div>
       </div>
     </section>
 
@@ -237,7 +252,7 @@
 
     <section class="project-detail-section">
       <h3>Metodología y datos</h3>
-      <p class="modal-description">Preparé los registros de visitas, pedidos y costos publicitarios: estandaricé los nombres de columnas, convertí las fechas y verifiqué duplicados y valores ausentes. Calculé usuarios activos por día, semana y mes, sesiones y duración, frecuencia de retorno, conversión por canal y dispositivo, pedidos y compra promedio. Después analicé cohortes, LTV, gasto por fuente, CAC y ROMI para comparar volumen, eficiencia y retorno a lo largo del tiempo.</p>
+      <p class="modal-description">Preparé los registros de visitas, pedidos y costos publicitarios: estandaricé los nombres de columnas, convertí las fechas y verifiqué duplicados y valores ausentes. Calculé usuarios activos por día, semana y mes, sesiones y duración, frecuencia de retorno, conversión por canal y dispositivo, pedidos y compra promedio. Después analicé cohortes, LTV, gasto por fuente, CAC y ROMI para comparar volumen, eficiencia y retorno. <strong>Asigné cada comprador a la fuente de su primera sesión</strong>, y calculé el ROMI como ingresos entre gasto: un valor de 1.0 significa que la fuente recuperó lo invertido.</p>
     </section>
 
     <section class="project-detail-section">
@@ -255,12 +270,17 @@
       <div class="chart-container project-chart">
         <h4>Costo de adquisición por fuente</h4>
         <img src="img/project_2/cac.png" alt="Mapa de calor del costo de adquisición de clientes por fuente y cohorte" class="responsive-chart">
-        <p class="chart-caption">El CAC permite contrastar la inversión de cada fuente con los clientes adquiridos por cohorte. En el análisis, la Fuente 3 presentó el costo de adquisición más alto.</p>
+        <p class="chart-caption">El CAC permite contrastar la inversión de cada fuente con los clientes que llegaron por ella. En todo el periodo, la Fuente 3 tuvo el costo de adquisición más alto (13.49).</p>
+      </div>
+      <div class="chart-container project-chart">
+        <h4>Retorno por fuente</h4>
+        <img src="img/project_2/romi.png" alt="Gráfica de barras del ROMI por fuente de adquisición, con una línea en 1.0 que marca la recuperación del gasto" class="responsive-chart">
+        <p class="chart-caption">Solo la Fuente 1 recupera su gasto con holgura. La Fuente 3, la de mayor inversión, recupera 0.39 por cada unidad gastada.</p>
       </div>
       <ul class="project-conclusions">
         <li>La <strong>Fuente 1 obtuvo la mayor tasa de conversión global (30.6%)</strong>. La Fuente 4 atrajo más tráfico, pero convirtió al 14.2%; las Fuentes 2 y 10 también mostraron tasas cercanas al 19%.</li>
         <li>La <strong>Fuente 3 concentró el mayor gasto y presentó el CAC más alto</strong>. El gasto de varias fuentes alcanzó sus mayores niveles en el último cuatrimestre de 2017.</li>
-        <li>Las <strong>Fuentes 9 y 10 registraron ROMI superior a 30× en su primer mes</strong>, pese a su menor volumen de tráfico. Las Fuentes 6 y 7 tuvieron tráfico muy bajo; la Fuente 6 mostró conversión nula.</li>
+        <li>La <strong>Fuente 1 obtuvo el ROMI más alto (1.49)</strong>. Las Fuentes 2, 9 y 5 apenas recuperaron su gasto (1.10, 1.04 y 1.02), y las Fuentes 4, 10 y 3 no lo recuperaron (0.93, 0.76 y 0.39). Las Fuentes 6 y 7 no tienen gasto registrado.</li>
         <li>El análisis de cohortes mostró diferencias de LTV: <strong>la cohorte de septiembre de 2017 alcanzó el LTV más alto</strong>. En los meses posteriores a la adquisición, los clientes que permanecieron activos aumentaron su frecuencia y tamaño promedio de compra.</li>
       </ul>
     </section>
@@ -268,8 +288,9 @@
     <section class="project-detail-section">
       <h3>Conclusiones y recomendaciones</h3>
       <ul class="project-conclusions">
-        <li>Probar aumentos graduales de presupuesto en las <strong>Fuentes 1, 9 y 10</strong>, monitoreando la evolución del CAC y el ROMI para confirmar que el rendimiento se mantenga al escalar.</li>
-        <li>Revisar y optimizar la inversión de la <strong>Fuente 3</strong>, cuyo alto volumen viene acompañado del CAC más elevado; evaluar también la continuidad de las Fuentes 6 y 7 con criterios de rentabilidad.</li>
+        <li>Probar aumentos graduales de presupuesto en la <strong>Fuente 1</strong>, monitoreando el CAC y el ROMI para confirmar que el rendimiento se mantenga al escalar.</li>
+        <li>Reducir y optimizar la inversión de la <strong>Fuente 3</strong>, que concentra el mayor gasto con el menor retorno, y revisar las Fuentes 4 y 10, que quedan por debajo del punto de recuperación.</li>
+        <li>Interpretar el ROMI con cautela: usa ingresos y no margen, y las cohortes más recientes han tenido menos tiempo para comprar.</li>
         <li>Considerar la estacionalidad y el comportamiento por cohorte al planificar campañas, y contrastar el predominio de visitas desde escritorio con los resultados de conversión y retorno antes de definir la mezcla de dispositivos.</li>
       </ul>
     </section>
@@ -277,16 +298,6 @@
     <div class="modal-actions">
       <a href="https://github.com/Rdpr00/Optimizaci-n-de-gastos-de-marketing.git" class="btn-primary" target="_blank" rel="noopener noreferrer">Ver Repositorio</a>
     </div>
-  </div>
-</div>
-
-<!-- Modal 3 de prueba -->
-<div id="modal-demo-3" class="modal">
-  <div class="modal-content">
-    <span class="close-modal" onclick="closeModal('modal-demo-3')">&times;</span>
-    <span class="modal-tag">Categoría • Herramienta</span>
-    <h2>Título del Proyecto 3</h2>
-    <p class="modal-description">Contenido de prueba para el Proyecto 3.</p>
   </div>
 </div>
 
